@@ -1,0 +1,16 @@
+@use "variables" as *;
+
+body {
+  background: $bg-gradient;
+  font-family: $font-base;
+  color: $text;
+  min-height: 100vh;
+}
+
+main {
+  margin-bottom: 60px;
+}
+
+h1, h2, h3 {
+  font-weight: 700;
+}

@@ -1,0 +1,12 @@
+@media (max-width: 768px) {
+  .navbar-brand {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .btn-primary,
+  .btn-warning {
+    width: 100%;
+  }
+}
